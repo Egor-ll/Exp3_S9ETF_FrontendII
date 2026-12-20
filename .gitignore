@@ -1,0 +1,10 @@
+node_modules/
+.idea/
+dist/
+coverage/
+cypress/videos/
+cypress/screenshots/
+.env
+
+.nyc_output/
+

@@ -1,0 +1,1 @@
+module.exports = { content: ['./index.html', './src/**/*.{js,jsx,ts,tsx}'], theme: { extend: { colors: { biblioteca: { 50:'#f6f8f2',100:'#edf3e8',500:'#6e9475',700:'#365b45' } }, fontFamily: { display:['Georgia','serif'] } } }, plugins: [] };

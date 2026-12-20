@@ -1,0 +1,11 @@
+{
+  "all": true,
+  "include": ["src/App.jsx", "src/appBase.js", "src/store.js", "src/pages/LibraryPage.jsx", "src/pages/ReadersPage.jsx", "src/pages/ModulePages.jsx", "src/services/libraryApi.js", "src/mocks/handlers.js", "src/mocks/libraryData.js"],
+  "exclude": ["**/*.test.*", "src/test/**", "src/main.jsx"],
+  "reporter": ["text-summary", "html", "lcov"],
+  "check-coverage": true,
+  "statements": 50,
+  "branches": 50,
+  "functions": 50,
+  "lines": 50
+}
